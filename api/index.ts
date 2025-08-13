@@ -1,0 +1,1 @@
+// This file is no longer needed - individual API routes will handle requests
